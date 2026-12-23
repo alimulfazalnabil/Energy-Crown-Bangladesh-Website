@@ -1,0 +1,9 @@
+{
+  "name": "Energy Crown Bangladesh",
+  "short_name": "Energy Crown",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#092c67",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
